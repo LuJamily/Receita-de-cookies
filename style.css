@@ -1,0 +1,24 @@
+div {
+    align-items: center;
+}
+
+#Percy{
+    height: 200px;
+    width: auto;
+}
+ul.li{
+    align-items: center;
+}
+#Receita de cookies do Percy Jackson{
+    height: 500px;
+    widht: auto; 
+}
+button{
+    border-radius: 50px;
+}
+p{
+    font-size: 18px;
+}
+li{
+    font-size: 22px;
+}
